@@ -344,3 +344,21 @@ replaymod.gui.advancedscreenshots.finished.description.360=You successfully crea
 replaymod.gui.advancedscreenshots.finished.description.veer=Upload and view the image in VR on VeeR.tv or open it on your disk.
 replaymod.gui.advancedscreenshots.finished.upload.veer=Upload to VeeR.tv
 replaymod.gui.advancedscreenshots.finished.showfile=Show file on disk
+
+# Managed production session
+replaymod.production.start_recording=Start Recording
+replaymod.production.stop_recording=Stop & Save
+replaymod.production.replay_center=Replay Center
+replaymod.production.transition=Switching session...
+replaymod.production.invalid_server=The current server address cannot be reused.
+replaymod.production.recording_saved=Replay saved.
+replaymod.production.save_failed=The replay could not be saved. You are still connected to the server.
+replaymod.production.replay_failed=The replay could not be opened. You are still connected to the server.
+replaymod.production.transfer_failed=Recording connection failed
+replaymod.production.transfer_failed.detail=Retry with recording enabled, or reconnect without recording.
+replaymod.production.retry_recording=Retry Recording
+replaymod.production.reconnect_without_recording=Reconnect Only
+replaymod.production.reconnect_failed=Unable to rejoin the server
+replaymod.production.reconnect_failed.detail=Retry the original server or exit the game.
+replaymod.production.retry=Retry
+replaymod.production.exit_game=Exit Game

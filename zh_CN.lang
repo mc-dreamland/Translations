@@ -344,3 +344,21 @@ replaymod.gui.advancedscreenshots.finished.description.360=您成功创建了360
 replaymod.gui.advancedscreenshots.finished.description.veer=上传到VeeR.tv的VR并查看图像，或在磁盘上打开它。
 replaymod.gui.advancedscreenshots.finished.upload.veer=上传到VeeR.tv
 replaymod.gui.advancedscreenshots.finished.showfile=显示磁盘上的文件
+
+# 网易生产环境会话
+replaymod.production.start_recording=开始录制
+replaymod.production.stop_recording=停止并保存
+replaymod.production.replay_center=回放中心
+replaymod.production.transition=正在切换会话……
+replaymod.production.invalid_server=无法复用当前服务器地址。
+replaymod.production.recording_saved=回放已保存。
+replaymod.production.save_failed=回放保存失败，您仍然在线。
+replaymod.production.replay_failed=回放打开失败，您仍然在线。
+replaymod.production.transfer_failed=录制连接失败
+replaymod.production.transfer_failed.detail=可重新尝试录制连接，或不录制直接重连。
+replaymod.production.retry_recording=重试录制
+replaymod.production.reconnect_without_recording=仅重新连接
+replaymod.production.reconnect_failed=无法重新加入服务器
+replaymod.production.reconnect_failed.detail=可重试原服务器，或退出游戏。
+replaymod.production.retry=重试
+replaymod.production.exit_game=退出游戏
