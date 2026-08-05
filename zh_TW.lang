@@ -201,6 +201,8 @@ replaymod.gui.rendering.timeleft=剩餘時間
 #Render Errors
 replaymod.gui.rendering.error.title=渲染失敗
 replaymod.gui.rendering.error.message=影片要渲染，需要安裝ffmpeg。
+replaymod.gui.rendering.error.ffmpegstartup.1=FFmpeg 無法啟動，或在編碼開始前已經結束。
+replaymod.gui.rendering.error.ffmpegstartup.2=請檢查 FFmpeg 安裝及其相依函式庫，然後重試。
 
 #Ingame Menu
 replaymod.gui.ingame.menu.addposkeyframe=新增位置關鍵影格
