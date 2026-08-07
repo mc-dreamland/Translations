@@ -291,6 +291,22 @@ replaymod.gui.rendering.error.ffmpegargs.2=你想恢复他们到默认值然后�
 replaymod.gui.rendering.error.ffmpegstartup.1=FFmpeg 无法启动，或在编码开始前已经退出。
 replaymod.gui.rendering.error.ffmpegstartup.2=请检查 FFmpeg 安装及其依赖库，然后重试。
 
+#FFmpeg downloader
+replaymod.gui.ffmpeg.download=下载并安装 FFmpeg
+replaymod.gui.ffmpeg.downloading.button=下载中...
+replaymod.gui.ffmpeg.downloading=下载中...
+replaymod.gui.ffmpeg.downloading.unknown=下载中...
+replaymod.gui.ffmpeg.installing=安装中...
+replaymod.gui.ffmpeg.done=完成
+replaymod.gui.ffmpeg.error=下载失败
+replaymod.gui.ffmpeg.status.idle=尚未安装 FFmpeg
+replaymod.gui.ffmpeg.status.downloading=正在下载 FFmpeg...
+replaymod.gui.ffmpeg.status.installing=正在安装 FFmpeg...
+replaymod.gui.ffmpeg.status.done=FFmpeg 已安装，返回后即可重新渲染。
+replaymod.gui.ffmpeg.status.exists=检测到已有 FFmpeg，未覆盖。返回后请重试渲染。
+replaymod.gui.ffmpeg.status.error=FFmpeg 下载失败，请检查网络后重试。
+replaymod.gui.ffmpeg.status.unsupported=当前平台不支持自动下载，请手动安装 FFmpeg。
+
 #Ingame Menu
 replaymod.gui.ingame.menu.addposkeyframe=添加位置关键帧
 replaymod.gui.ingame.menu.removeposkeyframe=移除位置关键帧

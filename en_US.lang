@@ -291,6 +291,22 @@ replaymod.gui.rendering.error.ffmpegargs.2=Do you want to reset them to the defa
 replaymod.gui.rendering.error.ffmpegstartup.1=FFmpeg could not start or exited before encoding began.
 replaymod.gui.rendering.error.ffmpegstartup.2=Check the FFmpeg installation and its required libraries, then try again.
 
+#FFmpeg downloader
+replaymod.gui.ffmpeg.download=Download & Install FFmpeg
+replaymod.gui.ffmpeg.downloading.button=Downloading...
+replaymod.gui.ffmpeg.downloading=Downloading...
+replaymod.gui.ffmpeg.downloading.unknown=Downloading...
+replaymod.gui.ffmpeg.installing=Installing...
+replaymod.gui.ffmpeg.done=Done
+replaymod.gui.ffmpeg.error=Download failed
+replaymod.gui.ffmpeg.status.idle=FFmpeg is not installed yet.
+replaymod.gui.ffmpeg.status.downloading=Downloading FFmpeg...
+replaymod.gui.ffmpeg.status.installing=Installing FFmpeg...
+replaymod.gui.ffmpeg.status.done=FFmpeg has been installed. Go back and render again.
+replaymod.gui.ffmpeg.status.exists=An existing FFmpeg installation was kept. Go back and try rendering again.
+replaymod.gui.ffmpeg.status.error=FFmpeg download failed. Check your network connection and try again.
+replaymod.gui.ffmpeg.status.unsupported=No FFmpeg download is available for this platform. Please install FFmpeg manually.
+
 #Ingame Menu
 replaymod.gui.ingame.menu.addposkeyframe=Add Position Keyframe
 replaymod.gui.ingame.menu.removeposkeyframe=Remove Position Keyframe
